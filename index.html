@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Preethi Gowda | Medical Device Quality Engineer</title>
+<meta name="description" content="Preethi Gowda, Manufacturing Quality Engineer and ASQ Certified Quality Engineer. Class III orthopedic implants, validation, and medical device quality systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@600&display=swap">
+<style>
+:root{
+  --bg:#F3F6F7; --surface:#FFFFFF; --fg:#11191D; --muted:#56656C; --line:#D3DEE2;
+  --accent:#0A6C7E; --accent-soft:#E0F0F2; --accent-ink:#FFFFFF; --good:#1D7A4F; --warn:#B44A1C; --label:#11191D;
+  --ink-draw:#1B3A44; --fill-draw:#E6F1F3; --metal:#9FB3BA;
+  --film:#0A1316; --film-fg:#DCEBEF; --film-dim:#7E979E; --bone:#B9D3DA; --glow:#6FE0EE;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --hand:"Caveat","Segoe Script",cursive;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1214; --surface:#141C1F; --fg:#E4ECEE; --muted:#97A8AE; --line:#253237;
+  --accent:#4FC3D4; --accent-soft:#12303A; --accent-ink:#0C1214; --good:#5CC795; --warn:#F08A5D; --label:#E4ECEE;
+  --ink-draw:#BFE3EA; --fill-draw:#16282E; --metal:#5E7880; color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--fg);font-family:var(--display);font-weight:800;font-stretch:112%;font-size:17px}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--fg)}
+.sym{display:inline-grid;place-items:center;min-width:34px;height:22px;padding:0 5px;border:1.5px solid var(--label);border-radius:2px;font:600 11px/1 var(--mono);color:var(--label);letter-spacing:.04em}
+section{padding-block:72px;border-bottom:1px solid var(--line)}
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.6vw,48px);font-weight:800;font-stretch:110%;line-height:1.04;margin-bottom:20px}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.lede{max-width:62ch;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--fg);font:600 15px var(--body);text-decoration:none;cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{border-color:var(--accent)}
+.btn[aria-pressed="true"]{border-color:var(--warn);color:var(--warn)}
+
+.hero{background:var(--film);color:var(--film-fg);border-bottom:0;padding-block:0;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 72% 45%,rgba(111,224,238,.14),transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center;padding-block:56px 40px;position:relative}
+.hero .wrap>*{min-width:0}
+.film-tag{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--mono);font-size:11.5px;color:var(--film-dim);letter-spacing:.08em;text-transform:uppercase}
+.film-tag b{color:var(--glow);font-weight:500}
+.hero h1{font-size:clamp(46px,8.6vw,98px);font-weight:800;font-stretch:118%;line-height:.92;margin-top:18px;letter-spacing:-.01em}
+.hero .thesis{font-size:clamp(19px,2.5vw,25px);line-height:1.35;max-width:24ch;margin-top:22px;font-family:var(--display);font-weight:500;font-stretch:96%}
+.hero .thesis em{font-style:normal;color:var(--glow)}
+.hero .sub{color:var(--film-dim);max-width:46ch;margin-top:16px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .btn{background:transparent;color:var(--film-fg);border-color:#2E464D}
+.hero .btn.primary{background:var(--glow);color:var(--film);border-color:var(--glow)}
+.xray{width:100%;max-width:420px;justify-self:center;display:block}
+.scan{animation:scan 6s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(-20px);opacity:0}15%{opacity:.7}85%{opacity:.7}100%{transform:translateY(520px);opacity:0}}
+.film-strip{border-top:1px solid #1E3238;position:relative}
+.film-strip .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-block:14px;font-family:var(--mono);font-size:12px;color:var(--film-dim)}
+.film-strip span b{color:var(--film-fg);font-weight:500}
+
+.letter{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.letter>*{min-width:0}
+.portrait{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;position:sticky;top:90px}
+.portrait svg{width:100%;height:auto;display:block}
+.portrait p{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:12px}
+.letter .body p{max-width:60ch;font-size:18.5px;line-height:1.65}
+.letter .body p+p{margin-top:16px}
+.letter .body .big{font-family:var(--display);font-size:clamp(24px,3.2vw,32px);line-height:1.2;font-weight:700;font-stretch:104%}
+.sign{font-family:var(--hand);font-size:42px;color:var(--accent);margin-top:18px;line-height:1}
+.habits{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:34px}
+.habit{border-top:2px solid var(--accent);padding-top:12px;min-width:0}
+.habit b{font-family:var(--display);font-size:17px;display:block}
+.habit p{color:var(--muted);font-size:15.5px;margin-top:4px}
+
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:30px}
+.dev{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-width:0;transition:transform .25s,border-color .25s}
+.dev:hover{transform:translateY(-3px);border-color:var(--accent)}
+.dev .art{background:var(--fill-draw);border-bottom:1px solid var(--line);aspect-ratio:16/10;display:grid;place-items:center;max-width:100%}
+.dev .art svg{width:82%;height:82%}
+.dev .txt{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px}
+.dev .who{font-family:var(--mono);font-size:11.5px;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.dev h3{font-size:20px}
+.dev p{color:var(--muted);font-size:15.5px}
+.g1{grid-column:span 4}.g2{grid-column:span 2}.g3,.g4,.g5{grid-column:span 2}
+.g1 .art{aspect-ratio:auto;min-height:260px}
+.g2 .art{aspect-ratio:auto;min-height:260px}
+.stroke{fill:none;stroke:var(--ink-draw);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.thin{stroke-width:1.3}
+.metal{fill:var(--metal);stroke:var(--ink-draw);stroke-width:2;stroke-linejoin:round}
+.soft{fill:var(--surface);stroke:var(--ink-draw);stroke-width:2;stroke-linejoin:round}
+.acc{fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round}
+.accf{fill:var(--accent)}
+.dash{stroke-dasharray:3 5}
+
+.feature{display:grid;grid-template-columns:.85fr 1.15fr;background:var(--surface);border:1.5px solid var(--accent);border-radius:12px;overflow:hidden;margin-top:28px}
+.feature>*{min-width:0}
+.feature-art{background:var(--fill-draw);display:grid;place-items:center;padding:24px;border-right:1px solid var(--line)}
+.feature-art svg{width:100%;max-width:320px;height:auto}
+.feature-txt{padding:26px 28px;display:flex;flex-direction:column;gap:12px}
+.feature-txt h3{font-size:clamp(22px,2.8vw,28px);font-stretch:105%}
+.feature-txt>p{max-width:60ch}
+.outcome{display:flex;gap:12px;align-items:center;background:var(--accent-soft);border-radius:8px;padding:12px 14px}
+.outcome .sym{border-color:var(--accent);color:var(--accent);flex:none}
+.advisor{color:var(--muted);font-size:15.5px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font-size:17.5px}
+.card p{color:var(--muted);font-size:15px}
+.card .meta{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-family:var(--mono);font-size:11.5px;padding:3px 9px;border-radius:4px;background:var(--bg);border:1px solid var(--line)}
+
+.life{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.phases{display:grid;grid-template-columns:repeat(6,1fr);border-bottom:1px solid var(--line)}
+.phase{appearance:none;background:none;border:0;border-right:1px solid var(--line);padding:14px 12px;text-align:left;cursor:pointer;font:inherit;color:var(--fg);min-width:0;position:relative}
+.phase:last-child{border-right:0}
+.phase .n{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.phase .t{display:block;font-weight:600;font-size:14.5px;line-height:1.25;margin-top:3px}
+.phase[aria-selected="true"]{background:var(--accent-soft)}
+.phase[aria-selected="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--accent)}
+.panel{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;padding:26px}
+.panel>*{min-width:0}
+.panel h3{font-size:24px}
+.panel .what{color:var(--muted);margin-top:8px;max-width:52ch}
+.panel ul{margin:14px 0 0;padding-left:18px}
+.panel ul li{padding:3px 0}
+.where{border-left:1px solid var(--line);padding-left:24px;margin:0}
+.where dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.where dd{margin:4px 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:11.5px;padding:3px 9px;border-radius:4px;background:var(--bg);border:1px solid var(--line)}
+
+.line-box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:26px}
+.traveler{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--muted);border-bottom:1px dashed var(--line);padding-bottom:12px;margin-bottom:16px}
+.traveler span{display:inline-flex;align-items:center;gap:8px}
+.ops{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.op{appearance:none;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:6px;padding:10px 8px;text-align:left;cursor:pointer;font:inherit;min-width:0;position:relative}
+.op .n{font-family:var(--mono);font-size:11px;color:var(--muted)}
+.op .t{display:block;font-weight:600;font-size:14px;line-height:1.25;margin-top:2px}
+.op.sel{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.op.done::after,.op.held::after{content:"";position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%}
+.op.done::after{background:var(--good)} .op.held::after{background:var(--warn)}
+.op.active{border-color:var(--accent)}
+.progress{height:6px;background:var(--line);border-radius:3px;margin:16px 0;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .35s}
+.detail{display:grid;grid-template-columns:1.3fr 1fr;gap:22px}
+.detail>*{min-width:0}
+.detail dl{margin:12px 0 0;display:grid;gap:10px}
+.detail dt{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.detail dd{margin:2px 0 0}
+.status{display:inline-flex;font-family:var(--mono);font-size:12px;padding:4px 10px;border-radius:4px;border:1px solid var(--line)}
+.status.ok{color:var(--good);border-color:var(--good)}
+.status.ncr{color:var(--warn);border-color:var(--warn)}
+.log{font-family:var(--mono);font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:12px;height:220px;overflow:auto;white-space:pre-wrap;line-height:1.55}
+.log .w{color:var(--warn)} .log .g{color:var(--good)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+
+.route{position:relative;margin-top:34px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.route::before{content:"";position:absolute;left:4%;right:4%;top:22px;border-top:2px dashed var(--line)}
+.stop{position:relative;min-width:0}
+.stop .pin{width:46px;height:46px;border-radius:50%;background:var(--surface);border:2px solid var(--accent);display:grid;place-items:center;font:600 12px var(--mono);color:var(--accent);position:relative}
+.stop.now .pin{background:var(--accent);color:var(--accent-ink)}
+.stop .yr{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:12px}
+.stop h3{font-size:17px;margin-top:2px}
+.stop p{color:var(--muted);font-size:15px;margin-top:4px}
+
+.tl{list-style:none;margin:24px 0 0;padding:0}
+.tl>li{display:grid;grid-template-columns:160px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.tl>li>*{min-width:0}
+.tl .when{font-family:var(--mono);font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl .org{color:var(--muted);font-size:15px;margin-top:2px}
+.tl ul{margin:10px 0 0;padding-left:18px}
+.tl ul li{padding:3px 0}
+.now-tag{display:inline-block;font-family:var(--mono);font-size:11px;color:var(--good);border:1px solid var(--good);border-radius:4px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.edu>div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
+.meta{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.certs{list-style:none;padding:0;margin:16px 0 0}
+.certs li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+.certs li span:last-child{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.stds{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.stds span{font-family:var(--mono);font-size:12.5px;padding:6px 10px;border:1.5px solid var(--label);border-radius:3px}
+
+.contact{border-bottom:0;text-align:left}
+.contact h2{font-size:clamp(34px,6vw,64px)}
+.addr{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.addr code{font-family:var(--mono);font-size:16px;background:var(--surface);border:1px solid var(--line);padding:8px 12px;border-radius:6px;user-select:all;overflow-wrap:anywhere}
+footer{padding-block:28px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .xray{max-width:300px;order:-1}
+  .letter{grid-template-columns:1fr;gap:28px}
+  .portrait{position:static;max-width:340px}
+  .gallery{grid-template-columns:1fr 1fr}
+  .g1{grid-column:1/-1}.g2,.g3,.g4,.g5{grid-column:span 1}
+  .feature{grid-template-columns:1fr}.feature-art{border-right:0;border-bottom:1px solid var(--line)}
+  .cards{grid-template-columns:1fr 1fr}
+  .phases{grid-template-columns:repeat(3,1fr)}
+  .phase:nth-child(3){border-right:0}
+  .phase:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .panel,.detail,.edu{grid-template-columns:1fr}
+  .where{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:18px}
+  .ops{grid-template-columns:repeat(3,1fr)}
+  .route{grid-template-columns:1fr;gap:22px}
+  .route::before{left:22px;right:auto;top:10px;bottom:10px;border-top:0;border-left:2px dashed var(--line)}
+  .stop{display:grid;grid-template-columns:46px 1fr;gap:0 16px}
+  .stop .yr{margin-top:0}
+  .stop>*:not(.pin){grid-column:2}
+  .stop .pin{grid-row:1/span 3}
+  .tl>li{grid-template-columns:1fr;gap:6px}
+  nav{display:none}
+}
+@media (max-width:520px){.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.g2,.g3,.g4,.g5{grid-column:1/-1}.habits{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.scan{opacity:0}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+  <a class="mark" href="#top"><span class="sym">MD</span>Preethi Gowda</a>
+  <nav aria-label="Sections">
+    <a href="#hello">About</a><a href="#devices">Devices</a><a href="#projects">Projects</a><a href="#lifecycle">Lifecycle</a><a href="#line">Manufacturing</a><a href="#journey">Journey</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-label="Introduction">
+  <div class="wrap">
+    <div>
+      <div class="film-tag"><span>Study: <b>Quality Engineer</b></span><span>Region: <b>Class III implants</b></span><span>View: AP</span></div>
+      <h1>Preethi Gowda.</h1>
+      <p class="thesis">I make sure the plate holding someone's bone together <em>was built right.</em></p>
+      <p class="sub">Medical device quality engineer and ASQ CQE. From design controls and validation to the production floor of Class III orthopedic implants.</p>
+      <div class="cta">
+        <a class="btn primary" href="#devices">See the devices I've worked on</a>
+        <a class="btn" href="#hello">Say hello</a>
+      </div>
+    </div>
+    <svg class="xray" viewBox="0 0 400 520" role="img" aria-label="Radiograph of a long bone with a fracture fixed by a titanium plate and six screws">
+      <defs>
+        <linearGradient id="boneG" x1="0" x2="1"><stop offset="0" stop-color="var(--bone)" stop-opacity=".25"/><stop offset=".5" stop-color="var(--bone)" stop-opacity=".6"/><stop offset="1" stop-color="var(--bone)" stop-opacity=".25"/></linearGradient>
+        <linearGradient id="scanG" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--glow)" stop-opacity="0"/><stop offset="1" stop-color="var(--glow)" stop-opacity=".5"/></linearGradient>
+      </defs>
+      <path d="M150 20 C120 20 112 52 128 78 C140 98 152 108 154 130 L158 250 L162 262" fill="url(#boneG)" stroke="var(--bone)" stroke-opacity=".5" stroke-width="1.5"/>
+      <path d="M150 20 C175 8 245 8 262 26 C276 42 266 70 250 86 C238 98 232 110 232 132 L230 248 L236 258" fill="url(#boneG)" stroke="var(--bone)" stroke-opacity=".5" stroke-width="1.5"/>
+      <path d="M128 78 C140 98 152 108 154 130 L158 250 L236 258 L230 248 L232 132 C232 110 238 98 250 86 C266 70 276 42 262 26 C245 8 175 8 150 20 C120 20 112 52 128 78Z" fill="url(#boneG)"/>
+      <path d="M164 272 L162 262 L236 258 L242 266 L238 390 C238 418 248 430 266 450 C286 472 280 506 250 510 C220 514 190 512 160 508 C128 504 118 476 140 452 C156 434 164 420 164 390 Z" fill="url(#boneG)" stroke="var(--bone)" stroke-opacity=".5" stroke-width="1.5"/>
+      <path d="M182 120 L184 250 M210 120 L208 250 M188 280 L190 400 M214 280 L212 400" stroke="var(--bone)" stroke-opacity=".25" stroke-width="1.2"/>
+      <path d="M156 256 L176 266 L190 254 L206 268 L220 256 L238 264" fill="none" stroke="var(--glow)" stroke-width="1.5" stroke-opacity=".8"/>
+      <rect x="230" y="150" width="30" height="230" rx="15" fill="var(--film-fg)" fill-opacity=".92"/>
+      <g fill="var(--film)">
+        <circle cx="245" cy="172" r="6"/><circle cx="245" cy="206" r="6"/><circle cx="245" cy="240" r="6"/>
+        <circle cx="245" cy="290" r="6"/><circle cx="245" cy="324" r="6"/><circle cx="245" cy="358" r="6"/>
+      </g>
+      <g stroke="var(--film-fg)" stroke-opacity=".9" stroke-width="5" stroke-linecap="round">
+        <path d="M245 172 L160 176"/><path d="M245 206 L162 210"/><path d="M245 240 L164 244"/>
+        <path d="M245 290 L170 292"/><path d="M245 324 L172 326"/><path d="M245 358 L174 360"/>
+      </g>
+      <g stroke="var(--film)" stroke-width="1.2" stroke-opacity=".7">
+        <path d="M230 168v8M220 168v8M210 169v8M200 169v8M190 170v8M180 170v8M170 171v8"/>
+        <path d="M230 286v8M220 286v8M210 287v8M200 287v8M190 287v8M180 288v8"/>
+      </g>
+      <text x="22" y="40" font-family="IBM Plex Mono, monospace" font-size="18" fill="var(--glow)">R</text>
+      <text x="22" y="500" font-family="IBM Plex Mono, monospace" font-size="10.5" fill="var(--film-dim)">Ti-6Al-4V · LOCKING PLATE</text>
+      <rect class="scan" x="0" y="0" width="400" height="18" fill="url(#scanG)"/>
+    </svg>
+  </div>
+  <div class="film-strip"><div class="wrap">
+    <span><b>MS</b> Biomedical Engineering</span><span><b>ASQ</b> Certified Quality Engineer</span><span><b>ISO 13485</b> Lead Auditor Training</span><span><b>LSS</b> Green Belt</span>
+  </div></div>
+</section>
+
+<section id="hello"><div class="wrap">
+  <div class="letter">
+    <div class="portrait">
+      <svg viewBox="0 0 300 300" role="img" aria-label="Illustration of a quality engineer's bench: calipers, a part, and a notebook">
+        <rect x="20" y="210" width="260" height="10" rx="3" class="soft"/>
+        <rect x="40" y="128" width="104" height="82" rx="6" class="soft"/>
+        <path d="M56 150h72M56 166h60M56 182h66M56 198h40" class="stroke thin"/>
+        <path d="M118 194l6 6 12-14" class="acc"/>
+        <path d="M168 60h20v150h-20z" class="metal"/>
+        <path d="M188 72h70v14h-70z" class="metal"/>
+        <path d="M188 112h52v14h-52z" class="metal"/>
+        <path d="M172 76v120" class="stroke thin dash"/>
+        <path d="M206 196h58" class="stroke"/>
+        <path d="M200 188h10v16h-10z" class="metal"/>
+        <path d="M214 192l4 8M222 192l4 8M230 192l4 8M238 192l4 8M246 192l4 8" class="stroke thin"/>
+        <circle cx="96" cy="72" r="34" class="soft"/>
+        <circle cx="96" cy="72" r="24" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+        <path d="M120 96l22 22" class="stroke" stroke-width="5"/>
+        <path d="M86 70l8 8 14-16" class="acc"/>
+      </svg>
+      <p>Bench, notebook, calipers. Most of my best answers start on the floor.</p>
+    </div>
+    <div class="body">
+      <p class="eyebrow"><span class="sym">Hi</span>A note from me</p>
+      <p class="big">I'm Preethi. I care about the moment a device meets a patient, and everything that has to go right before it gets there.</p>
+      <p>I started in X-ray manufacturing at GE HealthCare in Bengaluru, where a lean manager taught me to see waste and variation everywhere. Then I spent two years supporting medical equipment for hospitals across all five South Indian states, and saw what quality means once a device is in a clinician's hands.</p>
+      <p>That pulled me to Cleveland for my master's, where I led an augmented reality project with Cleveland Clinic cardiac surgeons. Since then I've worked on both sides of the device lifecycle: helping build a quality system from scratch at a startup, and today supporting Class III titanium implants on the production floor.</p>
+      <p>The thread through all of it is simple. Medical device work only makes sense if you understand the people at the end of it: the operator at the machine, the surgeon in the room, and the patient on the table.</p>
+      <p class="sign">Preethi</p>
+      <div class="habits">
+        <div class="habit"><b>Go to the floor first</b><p>I'd rather look at a problem with the person running the machine than discuss it from a desk.</p></div>
+        <div class="habit"><b>Rule out the gage</b><p>A measurement problem can look exactly like a part problem. I check before I conclude.</p></div>
+        <div class="habit"><b>Write it for the next person</b><p>A work instruction is only good if an operator can follow it on their first day.</p></div>
+        <div class="habit"><b>Think like the patient</b><p>Every disposition decision ends up inside someone. That's the standard I hold.</p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="devices"><div class="wrap">
+  <p class="eyebrow"><span class="sym">REF</span>Devices I've worked on</p>
+  <h2>Five devices, five sides of medtech.</h2>
+  <p class="lede">From a titanium screw to a hologram of the heart. Each drawing is a device I've supported, built, or brought to the people who use it.</p>
+  <div class="gallery">
+    <article class="dev g1">
+      <div class="art"><svg viewBox="0 0 520 260" role="img" aria-label="A titanium bone plate with six holes and two bone screws">
+        <rect x="40" y="70" width="440" height="56" rx="28" class="metal"/>
+        <g fill="var(--fill-draw)" stroke="var(--ink-draw)" stroke-width="2">
+          <circle cx="90" cy="98" r="13"/><circle cx="160" cy="98" r="13"/><circle cx="230" cy="98" r="13"/>
+          <circle cx="290" cy="98" r="13"/><circle cx="360" cy="98" r="13"/><circle cx="430" cy="98" r="13"/>
+        </g>
+        <path d="M60 84h400" class="stroke thin" opacity=".4"/>
+        <rect x="70" y="170" width="26" height="30" rx="6" class="metal"/>
+        <path d="M78 185h10" class="stroke thin"/>
+        <path d="M96 178h190l18 7-18 7H96z" class="metal"/>
+        <path d="M112 176l6 18M126 176l6 18M140 176l6 18M154 176l6 18M168 176l6 18M182 176l6 18M196 176l6 18M210 176l6 18M224 176l6 18M238 176l6 18M252 176l6 18M266 176l6 18" class="stroke thin"/>
+        <rect x="320" y="200" width="22" height="26" rx="5" class="metal"/>
+        <path d="M342 207h110l14 6-14 6H342z" class="metal"/>
+        <path d="M356 205l5 16M368 205l5 16M380 205l5 16M392 205l5 16M404 205l5 16M416 205l5 16M428 205l5 16" class="stroke thin"/>
+        <path d="M230 70 V40 H300" class="acc"/><circle cx="230" cy="70" r="4" class="accf"/>
+        <text x="306" y="44" font-family="IBM Plex Mono, monospace" font-size="13" fill="var(--accent)">Anodized for color coding</text>
+        <path d="M180 194 V232 H120" class="acc"/><circle cx="180" cy="194" r="4" class="accf"/>
+        <text x="20" y="236" font-family="IBM Plex Mono, monospace" font-size="13" fill="var(--accent)">Thread: in-process check</text>
+      </svg></div>
+      <div class="txt"><span class="who">TheraMed Devices · Now</span><h3>Trauma plates and screws</h3><p>Class III titanium implants at PMA level. I support them from CNC machining through cleaning, passivation, anodizing, and inspection, and helped qualify 5 of the machines that make them.</p></div>
+    </article>
+    <article class="dev g2">
+      <div class="art"><svg viewBox="0 0 260 260" role="img" aria-label="Hologram of a heart seen through an augmented reality headset">
+        <path d="M40 92c0-22 30-36 90-36s90 14 90 36v18c0 14-12 22-26 22h-34l-10-12h-40l-10 12H66c-14 0-26-8-26-22z" class="soft"/>
+        <path d="M58 96c10-12 34-18 72-18s62 6 72 18" class="acc" opacity=".7"/>
+        <path d="M130 146v18" class="stroke thin dash"/>
+        <path d="M130 238c-40-26-62-48-62-72 0-16 12-28 28-28 14 0 26 8 34 20 8-12 20-20 34-20 16 0 28 12 28 28 0 24-22 46-62 72z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+        <path d="M112 162c6 10 6 24 0 34M150 160c-8 12-8 26 2 40" class="acc" opacity=".6"/>
+        <path d="M78 150l-14-6M182 150l14-6M70 186l-16 2M190 186l16 2" class="acc dash"/>
+      </svg></div>
+      <div class="txt"><span class="who">Cleveland Clinic · MediView XR</span><h3>Holographic heart</h3><p>Developed an AR system that shows cardiac anatomy in 3D on HoloLens, used successfully in a simulated surgery.</p></div>
+    </article>
+    <article class="dev g3">
+      <div class="art"><svg viewBox="0 0 260 180" role="img" aria-label="Layered wound dressing with a porous structure">
+        <path d="M40 110l90-44 90 44-90 44z" class="soft"/>
+        <path d="M40 96l90-44 90 44-90 44z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+        <path d="M40 82l90-44 90 44-90 44z" class="soft"/>
+        <g fill="none" stroke="var(--ink-draw)" stroke-width="1.2" opacity=".55">
+          <circle cx="100" cy="78" r="6"/><circle cx="124" cy="68" r="6"/><circle cx="148" cy="78" r="6"/><circle cx="124" cy="90" r="6"/><circle cx="100" cy="98" r="5"/><circle cx="152" cy="98" r="5"/><circle cx="174" cy="86" r="5"/><circle cx="78" cy="88" r="5"/>
+        </g>
+        <path d="M190 30c-8 12-12 18-12 24a12 12 0 0 0 24 0c0-6-4-12-12-24z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+      </svg></div>
+      <div class="txt"><span class="who">Auxilium Health</span><h3>Wound care biomaterials</h3><p>Helped build the QMS, wrote 12+ V&amp;V protocols, and was part of a DOE that cut deviations by about 65%.</p></div>
+    </article>
+    <article class="dev g4">
+      <div class="art"><svg viewBox="0 0 260 180" role="img" aria-label="A C-arm X-ray system over a patient table">
+        <path d="M70 40a70 70 0 0 1 120 0" class="stroke" stroke-width="10" stroke="var(--metal)"/>
+        <path d="M70 40a70 70 0 0 1 120 0" class="stroke"/>
+        <rect x="52" y="34" width="36" height="22" rx="4" class="metal"/>
+        <rect x="172" y="34" width="36" height="22" rx="4" class="metal"/>
+        <path d="M70 56l60 64M190 56l-60 64" class="acc dash"/>
+        <rect x="40" y="120" width="180" height="12" rx="4" class="soft"/>
+        <path d="M80 132v30M180 132v30M66 162h128" class="stroke"/>
+        <path d="M130 10v14" class="stroke"/>
+      </svg></div>
+      <div class="txt"><span class="who">GE HealthCare · Bengaluru</span><h3>X-ray systems</h3><p>Worked on Six Sigma and value stream mapping in X-ray manufacturing, cutting cycle time 15%.</p></div>
+    </article>
+    <article class="dev g5">
+      <div class="art"><svg viewBox="0 0 260 180" role="img" aria-label="A hospital patient monitor showing a heart rhythm">
+        <rect x="50" y="24" width="160" height="108" rx="10" class="soft"/>
+        <rect x="62" y="36" width="136" height="84" rx="4" fill="var(--accent-soft)" stroke="var(--ink-draw)" stroke-width="1.5"/>
+        <path d="M68 86h26l8-22 10 40 10-30 6 12h26l8-16 8 16h22" class="acc"/>
+        <text x="160" y="56" font-family="IBM Plex Mono, monospace" font-size="13" fill="var(--accent)">72</text>
+        <path d="M130 132v22M96 154h68" class="stroke"/>
+      </svg></div>
+      <div class="txt"><span class="who">GENWORKS Health · India</span><h3>Hospital equipment</h3><p>Supported medical equipment for hospitals across all five South Indian states.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <p class="eyebrow"><span class="sym">R&amp;D</span>Projects</p>
+  <h2>Things I've built.</h2>
+  <article class="feature">
+    <div class="feature-art"><svg viewBox="0 0 320 300" role="img" aria-label="A holographic heart above a surgical training model, viewed through an AR headset">
+      <rect x="30" y="222" width="260" height="16" rx="5" class="soft"/>
+      <path d="M70 238v32M250 238v32M56 270h208" class="stroke"/>
+      <path d="M80 222c10-26 40-36 80-36s70 10 80 36" class="soft"/>
+      <circle cx="110" cy="200" r="14" class="soft"/>
+      <path d="M160 186v-30" class="acc dash"/>
+      <path d="M160 150c-36-22-56-42-56-64 0-14 11-25 25-25 13 0 24 7 31 18 7-11 18-18 31-18 14 0 25 11 25 25 0 22-20 42-56 64z" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+      <path d="M144 82c6 10 6 22 0 32M178 80c-8 12-8 24 2 36" class="acc" opacity=".6"/>
+      <path d="M96 96l-16-6M224 96l16-6M92 128l-18 2M228 128l18 2" class="acc dash"/>
+      <path d="M196 30c0-10 18-16 46-16s46 6 46 16v8c0 7-6 11-13 11h-17l-5-6h-22l-5 6h-17c-7 0-13-4-13-11z" class="soft"/>
+      <path d="M220 52l-40 30" class="stroke thin dash"/>
+    </svg></div>
+    <div class="feature-txt">
+      <p class="meta">MS project · Cleveland State University · Cleveland Clinic and MediView XR</p>
+      <h3>Real-Time 3D Cardiac Visualization System</h3>
+      <p>I was given a concept: take a patient's heart off the flat screen and put it in the room, as a hologram the whole surgical team could see together. Through my own research and close work with Cleveland Clinic cardiac surgery teams, I developed it into a working system on Microsoft HoloLens, built in Unity and C# on the MediView XR platform. I also designed a heart model in SolidWorks and 3D printed it, so surgeons had a physical reference next to the hologram.</p>
+      <div class="outcome"><span class="sym">✓</span><p><b>Result:</b> used successfully in an initial simulated surgery on a training model.</p></div>
+      <p class="advisor">Advised by Karl West, Director of Medical Device Solutions, Cleveland Clinic. This is the project that first drew me to software in medical devices.</p>
+      <div class="tags"><span>HoloLens</span><span>Unity</span><span>C#</span><span>MediView XR</span><span>SolidWorks</span><span>3D printing</span></div>
+    </div>
+  </article>
+  <div class="cards">
+    <article class="card"><p class="meta">Cleveland State University · Feb – May 2023</p><h3>Lift Up: lift-assist seat</h3><p>Designed a lift-assist seat prototype in CAD to help people move from sitting to standing.</p><div class="tags"><span>CAD</span><span>Assistive device</span></div></article>
+    <article class="card"><p class="meta">ACS College of Engineering · Dec 2019 – Jan 2020</p><h3>Non-invasive diabetic screening</h3><p>Explored screening for diabetes from near-infrared images of saliva, with image processing in MATLAB.</p><div class="tags"><span>MATLAB</span><span>NIR imaging</span></div></article>
+    <article class="card"><p class="meta">ACS College of Engineering · Aug 2019 – Aug 2020</p><h3>Early prediction of diabetic disease</h3><p>Used data analysis in Python to predict diabetic disease early from patient data.</p><div class="tags"><span>Python</span><span>Data analysis</span></div></article>
+    <article class="card"><p class="meta">Cleveland State University · Graduate biomechanics</p><h3>Biomechanical simulation</h3><p>Modeled and simulated mechanical systems in MSC ADAMS for graduate biomechanics coursework.</p><div class="tags"><span>MSC ADAMS</span><span>Biomechanics</span></div></article>
+  </div>
+</div></section>
+
+<section id="lifecycle"><div class="wrap">
+  <p class="eyebrow"><span class="sym">DHF</span>Across the lifecycle</p>
+  <h2>From design input to the hospital floor.</h2>
+  <p class="lede">Every medical device passes through the same phases, and quality has a job in each one. Pick a phase to see what quality owns there and where I've done that work.</p>
+  <div class="life">
+    <div class="phases" role="tablist" aria-label="Lifecycle phases" id="phases"></div>
+    <div class="panel" role="tabpanel" id="panel">
+      <div><h3 id="ph-title"></h3><p class="what" id="ph-what"></p><ul id="ph-did"></ul></div>
+      <dl class="where"><dt>Where</dt><dd id="ph-where"></dd><dt>Standards</dt><dd><div class="chips" id="ph-std"></div></dd></dl>
+    </div>
+  </div>
+</div></section>
+
+<section id="line"><div class="wrap">
+  <p class="eyebrow"><span class="sym">LOT</span>Manufacturing</p>
+  <h2>Every lot runs the line.</h2>
+  <p class="lede">A titanium implant lot passes through each operation on its traveler before it can be released. Run the line, or turn on <b>Show a nonconformance</b> and watch the lot go on hold at passivation and come back once the investigation is closed.</p>
+  <div class="line-box">
+    <div class="traveler"><span><span class="sym">REF</span>Sample: Ti-6Al-4V bone screw</span><span><span class="sym">LOT</span>T-0412 · Qty 120</span><span id="trav-status">Status: Ready</span></div>
+    <div class="ops" id="ops" role="tablist" aria-label="Operations"></div>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="detail">
+      <div>
+        <span class="status" id="opstatus">Ready</span>
+        <h3 id="op-title" style="margin-top:10px"></h3>
+        <dl>
+          <div><dt>What it checks</dt><dd id="d-check"></dd></div>
+          <div><dt>Pass means</dt><dd id="d-pass"></dd></div>
+          <div><dt>What it catches</dt><dd id="d-catch"></dd></div>
+        </dl>
+      </div>
+      <div><p class="eyebrow" style="margin-bottom:6px">Lot history</p><div class="log" id="log" aria-live="polite"></div></div>
+    </div>
+    <div class="controls">
+      <button class="btn primary" id="run" type="button">Run the line</button>
+      <button class="btn" id="reset" type="button">Reset</button>
+      <button class="btn" id="fail" type="button" aria-pressed="false">Show a nonconformance</button>
+    </div>
+    <p class="note">An illustration of manufacturing quality on an implant line. The lot number and quantities are examples.</p>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <p class="eyebrow"><span class="sym">→</span>The journey</p>
+  <h2>Bengaluru to the Cleveland production floor.</h2>
+  <div class="route">
+    <div class="stop"><div class="pin">BE</div><p class="yr">2016 – 2020</p><h3>Biomedical engineering</h3><p>ACS College of Engineering, Bangalore. First projects in diabetic screening and data.</p></div>
+    <div class="stop"><div class="pin">GE</div><p class="yr">2019 – 2020</p><h3>X-ray manufacturing</h3><p>GE HealthCare. Learned lean and Six Sigma on a real line.</p></div>
+    <div class="stop"><div class="pin">GW</div><p class="yr">2020 – 2022</p><h3>Hospitals, South India</h3><p>GENWORKS Health. Saw devices in clinicians' hands.</p></div>
+    <div class="stop"><div class="pin">MS</div><p class="yr">2022 – 2024</p><h3>Cleveland</h3><p>MS at Cleveland State, AR heart project with Cleveland Clinic.</p></div>
+    <div class="stop now"><div class="pin">QE</div><p class="yr">2024 – now</p><h3>Quality engineer</h3><p>Startup QMS build, then Class III implants on the floor.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <p class="eyebrow"><span class="sym">CV</span>Experience</p>
+  <h2>Where I've worked.</h2>
+  <ol class="tl">
+    <li><div class="when">Apr 2026 — Now</div><div>
+      <h3>Manufacturing Quality Engineer (Contract)<span class="now-tag">Current</span></h3>
+      <p class="org">TheraMed Devices · Class III orthopedic implants</p>
+      <ul>
+        <li>Support production of Class III titanium trauma implants, plates and screws, at PMA level.</li>
+        <li>Line support across CNC machining, cleaning, passivation, and anodizing, working with operators on process issues.</li>
+        <li>Support inspection and nonconformance investigations.</li>
+        <li>Helped qualify 5 production machines; wrote 2 work instructions; provide fixture and tooling input.</li>
+        <li>Support incoming inspection and supplier corrective actions for raw titanium and outside processes.</li>
+      </ul></div></li>
+    <li><div class="when">Sep 2024 — Mar 2026</div><div>
+      <h3>Research and Product Quality Development Engineer</h3>
+      <p class="org">Auxilium Health (now Aeris Biosciences) · Cleveland, OH</p>
+      <ul>
+        <li>Contributed to building the quality management system from scratch.</li>
+        <li>Maintained design history files, traceability, and ISO 14971 risk files across 4 development programs; supported design transfer.</li>
+        <li>Authored 12+ V&amp;V protocols with zero QA rewrites, reducing documentation errors by about 70%.</li>
+        <li>Part of a full factorial DOE across 6 variables that cut deviations by about 65% and batch sign-off from 3+ weeks to under 1 week.</li>
+        <li>Supported IQ/OQ/PQ of a supercritical CO₂ dryer, completed in under 6 months and reused on 5 instruments.</li>
+        <li>Supported ISO 10993 biocompatibility testing; worked with 6 suppliers and 2 university partners, Cleveland Clinic and the University of Akron.</li>
+      </ul></div></li>
+    <li><div class="when">May 2023 — May 2024</div><div><h3>Laboratory Quality Technician (Internship)</h3><p class="org">Octet Scientific</p></div></li>
+    <li><div class="when">Oct 2020 — Jun 2022</div><div><h3>Product and Quality Specialist</h3><p class="org">GENWORKS Health · India</p><ul><li>Supported medical equipment for hospitals across all 5 South Indian states.</li></ul></div></li>
+    <li><div class="when">Jun 2019 — Feb 2020</div><div><h3>Engineering Intern</h3><p class="org">GE HealthCare · X-ray manufacturing · Bengaluru</p><ul><li>Worked under a lean manager on Six Sigma, value stream mapping, and quality; achieved a 15% cycle time reduction.</li></ul></div></li>
+  </ol>
+
+  <div style="margin-top:56px">
+    <p class="eyebrow"><span class="sym">EDU</span>Education and credentials</p>
+    <div class="edu">
+      <div><p class="meta">Aug 2022 — May 2024</p><h3 style="margin-top:6px">Master of Science, Biomedical Engineering</h3><p style="color:var(--muted)">Cleveland State University, Washkewicz College of Engineering</p></div>
+      <div><p class="meta">2016 — 2020</p><h3 style="margin-top:6px">Bachelor of Engineering, Biomedical Engineering</h3><p style="color:var(--muted)">ACS College of Engineering, Bangalore</p></div>
+    </div>
+    <ul class="certs">
+      <li><span>Certified Quality Engineer (CQE)</span><span>ASQ</span></li>
+      <li><span>ISO 13485:2016 Lead Auditor Training</span><span>Training</span></li>
+      <li><span>Lean Six Sigma Green Belt</span><span>Certification</span></li>
+      <li><span>Google Project Management Certificate</span><span>Google · 2025</span></li>
+    </ul>
+    <div class="stds" aria-label="Standards I work with"><span>21 CFR 820</span><span>ISO 13485:2016</span><span>ISO 14971</span><span>ISO 10993</span><span>Class III · PMA</span><span>IQ/OQ/PQ</span><span>DOE</span><span>SolidWorks</span><span>Python</span><span>MATLAB</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <p class="eyebrow"><span class="sym">@</span>Contact</p>
+  <h2>Let's build devices patients can trust.</h2>
+  <p class="lede">I'm always happy to talk about medical device quality, orthopedics, or a problem on your line.</p>
+  <div class="addr">
+    <code id="email">preethicgowda3@gmail.com</code>
+    <button class="btn" id="copy" type="button">Copy email</button>
+    <a class="btn" href="https://www.linkedin.com/in/preethigowda" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© Preethi Gowda</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const PH=[
+ {n:"01",t:"Design and development",what:"Turning user needs into a controlled design, with every requirement, output, and risk linked and documented.",did:["Maintained design history files across 4 development programs","Kept traceability from design inputs to outputs and verification","Contributed to ISO 14971 risk files","Led an AR surgical visualization project with Cleveland Clinic cardiac surgery teams"],where:"Auxilium Health · Cleveland State University with Cleveland Clinic",std:["21 CFR 820","ISO 13485 §7.3","ISO 14971"]},
+ {n:"02",t:"Verification and validation",what:"Proving the design and the processes that make it do what they must, against criteria set in advance.",did:["Authored 12+ V&V protocols with zero QA rewrites","Cut documentation errors by about 70%","Supported ISO 10993 biocompatibility testing","Part of a 6-variable full factorial DOE"],where:"Auxilium Health",std:["ISO 13485","ISO 10993","DOE"]},
+ {n:"03",t:"Design transfer",what:"Moving a design into production so it can be made consistently, with the right controls in place before release.",did:["Supported design transfer across 4 programs","Contributed to process FMEA work","Supported IQ/OQ/PQ of a supercritical CO₂ dryer, done in under 6 months and reused on 5 instruments"],where:"Auxilium Health",std:["ISO 13485 §7.3.8","pFMEA","IQ/OQ/PQ"]},
+ {n:"04",t:"Manufacturing",what:"Keeping every lot in control on the floor, catching problems early, and proving each one was built right.",did:["Support Class III titanium trauma implants at PMA level","Line support across CNC machining, cleaning, passivation, and anodizing","Inspection and nonconformance investigations","Helped qualify 5 production machines; wrote 2 work instructions","DOE cut deviations ~65% and batch sign-off from 3+ weeks to under 1"],where:"TheraMed Devices · Auxilium Health · GE HealthCare",std:["Class III · PMA","21 CFR 820","Process validation"]},
+ {n:"05",t:"Supplier quality",what:"Making sure what comes in from outside meets requirements, and that suppliers fix problems at the source.",did:["Incoming inspection for raw titanium and outside processes","Supplier corrective actions (SCARs)","Worked with 6 suppliers across 4 programs"],where:"TheraMed Devices · Auxilium Health",std:["ISO 13485 §7.4","SCAR"]},
+ {n:"06",t:"In the field",what:"Supporting devices once they're in use, where performance meets real clinical environments.",did:["Supported medical equipment for hospitals across all 5 South Indian states","Saw how product quality shows up for clinicians and patients"],where:"GENWORKS Health",std:["Customer support","Field quality"]}
+];
+let ph=3;
+PH.forEach((p,i)=>{const b=document.createElement("button");b.type="button";b.className="phase";b.id="ph"+i;b.setAttribute("role","tab");b.setAttribute("aria-controls","panel");
+ b.innerHTML=`<span class="n">${p.n}</span><span class="t">${p.t}</span>`;b.onclick=()=>{ph=i;drawPh()};
+ b.onkeydown=e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ph=(ph+(e.key==="ArrowRight"?1:-1)+PH.length)%PH.length;drawPh();$("ph"+ph).focus()}};$("phases").appendChild(b)});
+function drawPh(){const p=PH[ph];PH.forEach((_,i)=>{const b=$("ph"+i);b.setAttribute("aria-selected",i===ph);b.tabIndex=i===ph?0:-1});
+ $("ph-title").textContent=p.t;$("ph-what").textContent=p.what;$("ph-did").innerHTML="";p.did.forEach(d=>{const li=document.createElement("li");li.textContent=d;$("ph-did").appendChild(li)});
+ $("ph-where").textContent=p.where;$("ph-std").innerHTML="";p.std.forEach(s=>{const c=document.createElement("span");c.textContent=s;$("ph-std").appendChild(c)})}
+drawPh();
+const OPS=[
+ {n:"OP 10",t:"CNC machining",check:"Critical dimensions on the first parts and at set intervals: thread form, diameters, lengths, hole positions.",pass:"The part matches the drawing and the process is holding size.",catch:"Tool wear, setup errors, and drift before they turn into a lot of scrap."},
+ {n:"OP 20",t:"Cleaning",check:"Machining oils, chips, and residue are removed using the validated cleaning process.",pass:"Surfaces are clean enough for passivation to work properly.",catch:"Residue that would block passivation or carry contamination toward the patient."},
+ {n:"OP 30",t:"Passivation",check:"Bath chemistry, time, and temperature stay inside the validated parameters, with the lot record to prove it.",pass:"Free iron and contamination are removed so the protective oxide layer forms.",catch:"A bath out of range, which inspection afterward cannot fully detect."},
+ {n:"OP 40",t:"Anodizing",check:"Voltage, time, and bath conditions; color matches the specification for the part.",pass:"A controlled oxide layer with the right color code and surface finish.",catch:"Wrong color identification, burns, or uneven coating."},
+ {n:"OP 50",t:"Final inspection",check:"Dimensions, visual condition, and markings against the inspection plan, using a calibrated gage.",pass:"Every characteristic on the plan meets specification.",catch:"Anything earlier operations missed, before it can ship."},
+ {n:"OP 60",t:"Record review",check:"The traveler and device history record: every operation signed, every result recorded, any NCR closed.",pass:"The record proves the lot was built correctly, so it can be released.",catch:"Missing signatures, open nonconformances, or gaps in the record."}
+];
+const opsEl=$("ops"),logEl=$("log"),bar=$("bar");
+let sel=0,state=OPS.map(()=>""),timer=null,running=false,failOn=false;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+OPS.forEach((o,i)=>{const b=document.createElement("button");b.type="button";b.className="op";b.id="op"+i;b.setAttribute("role","tab");
+ b.innerHTML=`<span class="n">${o.n}</span><span class="t">${o.t}</span>`;b.onclick=()=>{sel=i;render()};opsEl.appendChild(b)});
+function log(msg,cls){const d=document.createElement("div");if(cls)d.className=cls;d.textContent=msg;logEl.appendChild(d);logEl.scrollTop=logEl.scrollHeight}
+function render(){
+ OPS.forEach((o,i)=>{const b=$("op"+i);b.className="op"+(i===sel?" sel":"")+(state[i]?" "+state[i]:"");b.setAttribute("aria-selected",i===sel)});
+ const o=OPS[sel];$("op-title").textContent=o.n+" · "+o.t;$("d-check").textContent=o.check;$("d-pass").textContent=o.pass;$("d-catch").textContent=o.catch;
+ const s=$("opstatus"),st=state[sel];s.className="status"+(st==="done"?" ok":st==="held"?" ncr":"");s.textContent=st==="done"?"Passed":st==="held"?"On hold · NCR open":st==="active"?"In process":"Not started";
+ bar.style.width=(state.filter(x=>x==="done").length/OPS.length*100)+"%";
+}
+const steps=[];
+function reset(){clearTimeout(timer);running=false;state=OPS.map(()=>"");logEl.textContent="";log("Lot T-0412 created · Qty 120 · traveler issued");$("trav-status").textContent="Status: Ready";$("run").textContent="Run the line";sel=0;render()}
+function plan(){steps.length=0;
+ OPS.forEach((o,i)=>{
+  steps.push(()=>{state[i]="active";sel=i;log(`${o.n} ${o.t}: started`)});
+  if(i===2&&failOn){
+   steps.push(()=>{state[i]="held";log(`${o.n} check failed: bath concentration recorded outside the validated range`,"w")});
+   steps.push(()=>{log("Lot placed on hold · parts tagged · NCR opened","w");$("trav-status").textContent="Status: On hold"});
+   steps.push(()=>log("Investigation: bath titration log shows a missed replenishment"));
+   steps.push(()=>log("Disposition: re-clean and re-passivate the lot under the validated process"));
+   steps.push(()=>log("Corrective action: replenishment check added to the work instruction"));
+   steps.push(()=>{state[1]="active";sel=1;log("Lot re-enters at OP 20 Cleaning")});
+   steps.push(()=>{state[1]="done";log("OP 20 Cleaning: passed","g")});
+   steps.push(()=>{state[i]="active";sel=i;log(`${o.n} ${o.t}: re-run`)});
+  }
+  steps.push(()=>{state[i]="done";log(`${o.n} ${o.t}: passed · signed off`,"g")});
+ });
+ steps.push(()=>{log("NCR closed · DHR complete · lot released","g");$("trav-status").textContent="Status: Released";$("run").textContent="Run again";running=false});
+}
+function tick(){if(!steps.length){running=false;return}steps.shift()();render();if(steps.length)timer=setTimeout(tick,reduce?0:650)}
+$("run").onclick=()=>{if(running){clearTimeout(timer);running=false;$("run").textContent="Resume";return}
+ if(state.every(x=>x==="done")||!steps.length){reset();plan()}running=true;$("run").textContent="Pause";$("trav-status").textContent="Status: In process";tick()};
+$("reset").onclick=()=>{reset();steps.length=0};
+$("fail").onclick=e=>{failOn=!failOn;e.currentTarget.setAttribute("aria-pressed",failOn);reset();steps.length=0};
+$("copy").onclick=async()=>{const t=$("email").textContent;try{await navigator.clipboard.writeText(t);$("copy").textContent="Copied"}catch(err){const r=document.createRange();r.selectNodeContents($("email"));const s=getSelection();s.removeAllRanges();s.addRange(r);$("copy").textContent="Selected, press Ctrl+C"}setTimeout(()=>$("copy").textContent="Copy email",2000)};
+reset();
+</script>
+</body>
+</html>
